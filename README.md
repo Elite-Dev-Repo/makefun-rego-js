@@ -5,4 +5,4 @@
 Entry for the [Rego in JavaScript desk round on make.fun](https://make.fun/bounty/desk-spec-rego-20261211).
 
 # makefun-rego-js
-Rego (OPA policy language) implemented in JavaScript - make.fun desk round entry
+Rego (OPA policy language) implemented in JavaScript — entry for the make.fun Rego in JavaScript desk round.
